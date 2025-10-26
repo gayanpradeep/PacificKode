@@ -1,0 +1,16 @@
+org\infoins\pages\AddCart\AddCartProcess.class
+org\infoins\pages\AddCart\SelectItem.class
+org\infoins\pages\Login\LogoutPage.class
+org\infoins\utils\login\LoginUser.class
+org\infoins\testrunner\TestRunner.class
+org\infoins\utils\ScreenshotUtil.class
+org\infoins\pages\AddCart\SearchItems.class
+org\infoins\utils\scroll\ScrollDownUtil.class
+org\infoins\utils\report\ChangePassword.class
+org\infoins\utils\ConfigReader.class
+org\infoins\constants\Constants.class
+org\infoins\utils\scroll\ScrollDownSlwUtil.class
+org\infoins\base\Main.class
+org\infoins\utils\driver\DriverFactory.class
+org\infoins\utils\type\TypingUtils.class
+org\infoins\pages\Login\LoginPage.class
